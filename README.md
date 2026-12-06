@@ -50,8 +50,20 @@ Currently learning Deep Learning, Machine Learning, and Agentic Systems, buildin
 ## GitHub Activity
 
 <div align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Trenttzzz/Trenttzzz/output/terminal-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Trenttzzz/Trenttzzz/output/terminal-light.svg"
+    />
+    <img
+      alt="GitHub terminal stats"
+      src="https://raw.githubusercontent.com/Trenttzzz/Trenttzzz/output/terminal-dark.svg"
+    />
+  </picture>
 
   <br />
 
