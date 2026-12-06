@@ -50,29 +50,8 @@ Currently learning Deep Learning, Machine Learning, and Agentic Systems, buildin
 ## GitHub Activity
 
 <div align="center">
-  <picture>
-    <source
-      srcset="./profile-summary-card-output/github_dark/3-stats.svg"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="./profile-summary-card-output/default/3-stats.svg"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img src="./profile-summary-card-output/default/3-stats.svg" alt="GitHub Stats" />
-  </picture>
-
-  <picture>
-    <source
-      srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="./profile-summary-card-output/default/2-most-commit-language.svg"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img src="./profile-summary-card-output/default/2-most-commit-language.svg" alt="Top Languages" />
-  </picture>
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages" />
 
   <br />
 
