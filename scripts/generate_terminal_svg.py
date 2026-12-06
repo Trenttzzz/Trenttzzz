@@ -80,6 +80,7 @@ THEMES: dict[str, dict[str, str]] = {
 }
 
 DEFAULT_LANG_COLOR = "#8b949e"
+EXCLUDED_LANGUAGES = {"Jupyter Notebook"}
 
 
 def fetch_graphql(username: str, token: str) -> dict[str, Any]:
@@ -108,6 +109,8 @@ def fetch_graphql(username: str, token: str) -> dict[str, Any]:
     for repo in repos:
         for edge in repo["languages"]["edges"]:
             name = edge["node"]["name"]
+            if name in EXCLUDED_LANGUAGES:
+                continue
             color = edge["node"].get("color") or DEFAULT_LANG_COLOR
             lang_bytes[name] = lang_bytes.get(name, 0) + edge["size"]
             lang_colors[name] = color
@@ -158,7 +161,7 @@ def fetch_rest_fallback(username: str) -> dict[str, Any]:
     lang_counts: dict[str, int] = {}
     for r in owned:
         lang = r.get("language")
-        if lang:
+        if lang and lang not in EXCLUDED_LANGUAGES:
             lang_counts[lang] = lang_counts.get(lang, 0) + 1
     total = sum(lang_counts.values()) or 1
     fallback_colors = {
