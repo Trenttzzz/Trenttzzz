@@ -2,7 +2,7 @@
 
 **ML Systems & Small Language Models** · Student at **Institut Teknologi Sepuluh Nopember**
 
-Currently learning Deep Learning, Machine Learning, and Agentic Systems, building small language models from scratch, low-level GPU inference engines, and local-cloud agentic systems.
+Currently exploring Deep Learning, Machine Learning, and Agentic Systems, building small language models from scratch, low-level GPU inference engines, and local-cloud agentic systems.
 
 <p>
   <a href="https://farichi.dev"><img src="https://img.shields.io/badge/Portfolio-farichi.dev-181717?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
@@ -13,7 +13,7 @@ Currently learning Deep Learning, Machine Learning, and Agentic Systems, buildin
 
 ---
 
-## Selected Projects
+## Projects
 
 ### Turing SLM Inference Engine
 *C++ & CUDA inference engine built from scratch for `Qwen3-0.6B` on a 4 GB GTX 1650 (Turing, no Tensor Cores).*
